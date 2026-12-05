@@ -1,5 +1,9 @@
 # Sulphur 2 for ComfyUI on Runpod
 
+![Sulphur 2 for ComfyUI on Runpod](docs/banner.png)
+
+**[Deploy on Runpod](https://console.runpod.io/deploy?template=b551wbs9zm)** · New to Runpod? Start with the [short guide](docs/runpod-readme.md).
+
 [![Runpod](https://api.runpod.io/badge/acdevmedia/comfyui-sulphur)](https://console.runpod.io/hub/listing/acdevmedia/comfyui-sulphur)
 
 Turn a prompt, a picture or a soundtrack into a video with sound. This is **Sulphur 2**, a fine-tune of LTX 2.3, ready to run in ComfyUI on a Runpod GPU.
